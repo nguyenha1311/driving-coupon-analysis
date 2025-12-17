@@ -2,7 +2,7 @@
 
 ## Overview
 
-Analysis of drivers’ coupon acceptance behavior using UCI dataset. Includes data cleaning, exploratory analysis, visualizations, and hypothesis testing to uncover factors influencing acceptance of bar, restaurant, and coffee coupons.
+This assignment analyzes customer behavior regarding coupon acceptance while driving. The goal is to use data visualization and probability distributions to distinguish between customers who accepted a driving coupon versus those who did not.
 
 ## Context
 
@@ -87,11 +87,43 @@ A brief report highlighting the differences between customers who did and did no
 - Data visualizations
 - Python analysis code
 
-This will serve as a portfolio piece demonstrating data analysis and visualization skills.
-
 ## Tips
 
 - Use `%matplotlib inline` in Jupyter for inline plots
 - Explore acceptance rates by different user segments
 - Consider interactions between multiple factors (e.g., time of day + passenger type)
 - Create compelling visualizations to tell the data story
+
+---
+
+## Coupon Acceptance Behavior: Key Insights
+
+### Overall Acceptance
+
+- About **57%** of drivers accepted a coupon (either immediately or before expiration)
+- Acceptance varies significantly by coupon type:
+  - **Cheap restaurants (<$20)**: Highest acceptance (72%)
+  - **Carry-out**: 68.42%
+  - **Coffee House**: Moderate (51.35%)
+  - **Bar**: Lowest (23.07%)
+
+### Who Accepts More Often?
+
+**Frequency of Visits:**
+- Drivers who frequent bars or coffee houses are far more likely to accept related coupons
+- Example: Bar coupon acceptance jumps from ~19% (never go to bars) to ~78% (visit bars 4–8 times/month)
+
+**Passenger Type:**
+- Drivers with **friends** or **alone** have higher acceptance
+- Drivers with **kids** in the car have sharply lower acceptance (especially for bar coupons)
+
+**Demographics:**
+- **Younger drivers (<30)** tend to accept more bar and coffee coupons
+- **Non-widowed** drivers show slightly higher acceptance
+
+### Who Declines More Often?
+
+- Drivers with **kids** in the car
+- Those with **urgent destinations** or **long detours**
+- People who **rarely visit bars or coffee houses**
+
