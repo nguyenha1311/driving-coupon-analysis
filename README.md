@@ -1,5 +1,7 @@
 # Will the Customer Accept the Coupon?
 
+**📓 [View Analysis Notebook](./prompt.ipynb)**
+
 ## Overview
 
 This assignment analyzes customer behavior regarding coupon acceptance while driving. The goal is to use data visualization and probability distributions to distinguish between customers who accepted a driving coupon versus those who did not.
